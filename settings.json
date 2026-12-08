@@ -75,6 +75,7 @@
       "Bash(sudo *)"
     ]
   },
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -108,7 +109,6 @@
       }
     ]
   },
-  "model": "opus",
   "enabledPlugins": {
     "tokeneconomizer@tokeneconomizer": true
   },
